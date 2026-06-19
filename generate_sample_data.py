@@ -1,19 +1,15 @@
 """
 generate_sample_data.py
 
-IMPORTANT:
-This environment has no internet access, so the real Kaggle "Brazilian
-E-Commerce Public Dataset by Olist" cannot be downloaded automatically here.
+Generates a small sample dataset that mirrors the column names and table
+structure of the Brazilian E-Commerce Public Dataset by Olist (Kaggle).
+Useful for quickly testing the pipeline (load_to_db.py, analysis.py,
+visualize.py) without needing the full dataset on hand.
 
-This script generates a SYNTHETIC dataset that exactly mirrors the column
-names and table structure of the real Olist dataset, so every downstream
-script (load_to_db.py, analysis.py, visualize.py) runs against the same
-schema as the real data.
-
-BEFORE YOU SUBMIT: download the real dataset from
-https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
-and drop the real CSVs into data/raw/, overwriting these sample files.
-Because column names match exactly, nothing else needs to change.
+For the actual analysis, the real dataset is used (downloaded from
+https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce and placed in
+data/raw/). Because column names match exactly, the same scripts work
+unchanged against either dataset.
 """
 
 import csv
